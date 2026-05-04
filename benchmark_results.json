@@ -1,0 +1,42 @@
+[
+  {
+    "Model": "A",
+    "PE": "Yes",
+    "Heads": 1,
+    "Layers": 1,
+    "Val Acc": "0.7000",
+    "Test Acc": "0.6940",
+    "Time (min)": "0.23",
+    "Params": 33922
+  },
+  {
+    "Model": "B",
+    "PE": "Yes",
+    "Heads": 4,
+    "Layers": 1,
+    "Val Acc": "0.7220",
+    "Test Acc": "0.7120",
+    "Time (min)": "0.22",
+    "Params": 33922
+  },
+  {
+    "Model": "C",
+    "PE": "No",
+    "Heads": 4,
+    "Layers": 1,
+    "Val Acc": "0.5360",
+    "Test Acc": "0.5000",
+    "Time (min)": "0.22",
+    "Params": 33922
+  },
+  {
+    "Model": "D",
+    "PE": "Yes",
+    "Heads": 4,
+    "Layers": 2,
+    "Val Acc": "0.7240",
+    "Test Acc": "0.7200",
+    "Time (min)": "0.31",
+    "Params": 67394
+  }
+]
